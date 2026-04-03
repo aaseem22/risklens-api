@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+pandas
+yfinance
+scipy
+statsmodels
+pydantic
+
+
